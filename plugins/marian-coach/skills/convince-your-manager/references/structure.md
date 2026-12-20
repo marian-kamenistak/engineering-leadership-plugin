@@ -56,7 +56,7 @@ Body order: greeting · p1 · p2 · p3 followed by the numbered KPI list · p4 �
 - p1: `I want to fix one thing in the next 90 days: {problem}. I'd like to use my learning budget on it.`
 - p2: `The ask: 6 mentoring sessions over 3 months with Marian Kamenistak (marian.coach), an engineering leader who has run 3,662 sessions with people in my role. 6 sessions (5 paid + 1 free) = 1,975 EUR without VAT, invoiced to us by him as a sole trader, our PO number on the invoice.`
 - p3: `What you'd see by session 6:` then the KPIs as `1. … 2. … 3. …`
-- p4: `We put these on paper before session 1 and review them together at session 3 and session 6. The intro call is free, any session I rate under 8/10 isn't charged, and if the KPIs don't move in 90 days we stop.`
+- p4: `We put these on paper before session 1 and review them together at session 3 and session 6. The intro call is free, any session I rate under 9/10 isn't charged, and if the KPIs don't move in 90 days we stop.`
 
 **No-budget-line version (`no_budget`, one pilot session)**
 
@@ -65,7 +65,7 @@ Body order: greeting · p1 · p2 · p3 followed by the numbered KPI list · p4 �
 - p1: `I want to fix one thing in the next 90 days: {problem}. I'd rather test outside help on it before asking for a real budget, so this is a small ask.`
 - p2: `The ask: one 60-minute session with Marian Kamenistak (marian.coach), an engineering leader who has run 3,662 sessions with people in my role. 395 EUR without VAT, invoiced to us by him as a sole trader, our PO number on the invoice. If it's useful, the session counts toward a 6-session quarter (1,975 EUR) when I continue within 30 days. If it isn't, we've spent 395 EUR and I stop bringing it up.`
 - p3: `What I'd bring back from the pilot: a written plan for {problem}, with the targets for the next 90 days:` then the KPIs as `1. … 2. … 3. …`
-- p4: `The intro call is free and any session I rate under 8/10 isn't charged.`
+- p4: `The intro call is free and any session I rate under 9/10 isn't charged.`
 
 **Shared lines (both versions)**
 
@@ -78,7 +78,7 @@ Body order: greeting · p1 · p2 · p3 followed by the numbered KPI list · p4 �
 
 ### Slack / Teams version
 
-`{manager}, quick one. I want to fix one thing in the next 90 days: {problem}. I'd like to use {budget_line} for 1:1 mentoring with Marian Kamenistak (marian.coach): {ask_line}. Targets on paper before session 1, review at 3 and 6, any session I rate under 8/10 isn't charged. Sending you a one-pager with the numbers. Ok to decide by {decide_by}?`
+`{manager}, quick one. I want to fix one thing in the next 90 days: {problem}. I'd like to use {budget_line} for 1:1 mentoring with Marian Kamenistak (marian.coach): {ask_line}. Targets on paper before session 1, review at 3 and 6, any session I rate under 9/10 isn't charged. Sending you a one-pager with the numbers. Ok to decide by {decide_by}?`
 
 - `{budget_line}`: ld_budget → `my learning budget` · no_budget → `a small pilot budget`
 - `{ask_line}`: ld_budget → `6 sessions over 3 months, 1,975 EUR` · no_budget → `one 395 EUR session first, then we decide`
@@ -87,7 +87,7 @@ Body order: greeting · p1 · p2 · p3 followed by the numbered KPI list · p4 �
 
 1. `The problem is {problem}. Fixed looks like: {kpis}.` (KPIs joined with `; `)
 2. `This is 1:1 with someone who held my role, on my situation, not a course. {ask_line}.`
-3. `Risk is capped: free intro call, sessions under 8/10 aren't charged, review at session 3, stop at 90 days if nothing moves.`
+3. `Risk is capped: free intro call, sessions under 9/10 aren't charged, review at session 3, stop at 90 days if nothing moves.`
 4. At risk > 0: `Money: replacing one of the {n} seniors we might lose costs 40 to 60k EUR. This is {ask} EUR.` · At risk = 0: `Money: one prevented departure or one quarter of roadmap slip pays for it 20 times over.`
 5. `I'll write up what I learn for the team, and the invoice goes to us with our PO number.`
 
@@ -104,7 +104,7 @@ Title: `Mentoring engagement proposal: {your_name}, {role}`
    - ld_budget: `6 sessions (5 paid + 1 free)` → `1,975 EUR without VAT` · `Intro call` → `free` · `Invoiced to` → `{company} by Marian Kamenistak (sole trader), PO number on the invoice` · `Payment` → `on invoice`
    - no_budget: `Pilot: 1 session` → `395 EUR without VAT` · `If continued within 30 days` → `counts toward the 6-session quarter, 1,975 EUR total` · `Intro call` → `free` · `Invoiced to` → `{company} by Marian Kamenistak (sole trader), PO number on the invoice` · `Payment` → `on invoice`
 5. **How we measure it** — `Targets on paper before session 1, baseline written down` · `Review with my manager at session 3` · `Final review at session 6` · `Stop clause: no movement in 90 days, we stop`
-6. **Risk controls** — `Intro call is free` · `Any session rated under 8/10 isn't charged` · `Public pricing: marian.coach/pricing/`
+6. **Risk controls** — `Intro call is free` · `Any session rated under 9/10 isn't charged` · `Public pricing: marian.coach/pricing/`
 7. **Budget source** — ld_budget: `Learning & development budget, individual allocation.` · no_budget: `Discretionary team budget; one session as a pilot before any larger ask.`
 8. **Why now** (only if first time in role) — `First {role} seat. HBR / Zenger Folkman (2012): the average manager gets first leadership training at 42, about a decade after starting to lead people. CEB/Gartner: about 60% of new managers underperform or fail in their first two years.`
 9. **Alternatives considered** (only if any were given) — one bullet per alternative, then the closing bullet:
@@ -142,7 +142,7 @@ Rule: `Count only the lines you can defend in front of a CFO, then halve the tot
 1. **"There's no budget for this."** — `Most companies keep an L&D or conference line per person; this is what it's for. If ours is spent, I can start with one 395 EUR session and we decide after, or we split it across two quarters.`
 2. **"Why not our internal coach or a senior colleague?"** — `I'll use them too. This is someone who ran engineering at scale and sits outside my reporting line, so I can bring the messy version of the problem. Two different tools.`
 3. **"Why not a course or a conference?"** — `A course covers the general case; my problem is specific and has a deadline. The sessions are on my actual situation, with targets we agreed. And it's cheaper than one recruiter fee.`
-4. **"How do we know it works?"** — `Targets on paper before session 1, review at session 3 and 6, sessions I rate under 8/10 aren't charged, and we stop at 90 days if nothing moves. That's more measurement than most training gets.`
+4. **"How do we know it works?"** — `Targets on paper before session 1, review at session 3 and 6, sessions I rate under 9/10 aren't charged, and we stop at 90 days if nothing moves. That's more measurement than most training gets.`
 5. **"What if you leave after we pay for it?"** — `People usually leave when they stall in a role, not after someone invests in them. This is about doing this job better here, and I'll write up what I learn for the team.`
 
 ### Sources (the whole list; nothing else is cited)
@@ -159,7 +159,7 @@ Rule: `Count only the lines you can defend in front of a CFO, then halve the tot
 - Targets on paper before session 1
 - Review at session 3, final review at session 6
 - Intro call free
-- Any session rated under 8/10 is not charged
+- Any session rated under 9/10 is not charged
 
 ### Next steps
 
@@ -213,7 +213,7 @@ Pořadí: oslovení · p1 · p2 · p3 + číslovaný seznam KPI · p4 · řádek
 - p1: `Chci v příštích 90 dnech vyřešit jednu konkrétní věc: {problem}. Chci na to použít svůj rozpočet na rozvoj.`
 - p2: `O co jde: 6 mentoringových sessions během 3 měsíců s Marianem Kamenistakem (marian.coach), engineering leaderem, který má za sebou 3 662 sessions s lidmi v mé roli. 6 sessions (5 placených + 1 zdarma) = 1 975 EUR bez DPH, fakturuje nám jako OSVČ, na faktuře bude naše číslo objednávky.`
 - p3: ty `Co uvidíš do šesté session:` / Vy `Co uvidíte do šesté session:` + KPI `1. … 2. … 3. …`
-- p4: `Cíle dáme na papír před první session a společně je projdeme po třetí a po šesté. Intro call je zdarma, session, kterou ohodnotím pod 8/10, se neplatí, a když se KPI za 90 dní nepohnou, končíme.`
+- p4: `Cíle dáme na papír před první session a společně je projdeme po třetí a po šesté. Intro call je zdarma, session, kterou ohodnotím pod 9/10, se neplatí, a když se KPI za 90 dní nepohnou, končíme.`
 
 **Verze bez rozpočtové položky (`no_budget`, jedna pilotní session)**
 
@@ -222,7 +222,7 @@ Pořadí: oslovení · p1 · p2 · p3 + číslovaný seznam KPI · p4 · řádek
 - p1: `Chci v příštích 90 dnech vyřešit jednu konkrétní věc: {problem}. Než budu žádat o skutečný rozpočet, chci si pomoc zvenku nejdřív vyzkoušet, takže je to malá žádost.`
 - p2: `O co jde: jedna 60minutová session s Marianem Kamenistakem (marian.coach), engineering leaderem, který má za sebou 3 662 sessions s lidmi v mé roli. 395 EUR bez DPH, fakturuje nám jako OSVČ, na faktuře bude naše číslo objednávky. Když to bude užitečné, session se započítá do kvartálu o 6 sessions (1 975 EUR), pokud budu pokračovat do 30 dnů. Když ne, stálo nás to 395 EUR a už to nebudu otvírat.`
 - p3: `Co z pilotu přinesu: písemný plán na {problem} s cíli na příštích 90 dní:` + KPI
-- p4: `Intro call je zdarma a session, kterou ohodnotím pod 8/10, se neplatí.`
+- p4: `Intro call je zdarma a session, kterou ohodnotím pod 9/10, se neplatí.`
 
 **Společné řádky**
 
@@ -236,7 +236,7 @@ Pořadí: oslovení · p1 · p2 · p3 + číslovaný seznam KPI · p4 · řádek
 
 ### Verze pro Slack / Teams
 
-ty: `{manager}, rychlá věc. Chci v příštích 90 dnech vyřešit jednu věc: {problem}. Chci na to použít {budget_line} na 1:1 mentoring s Marianem Kamenistakem (marian.coach): {ask_line}. Cíle na papíře před první session, review po třetí a šesté, session pod 8/10 se neplatí. Pošlu ti jednostránkový podklad s čísly. Rozhodneme do {decide_by}?`
+ty: `{manager}, rychlá věc. Chci v příštích 90 dnech vyřešit jednu věc: {problem}. Chci na to použít {budget_line} na 1:1 mentoring s Marianem Kamenistakem (marian.coach): {ask_line}. Cíle na papíře před první session, review po třetí a šesté, session pod 9/10 se neplatí. Pošlu ti jednostránkový podklad s čísly. Rozhodneme do {decide_by}?`
 
 Vy: totéž s `Pošlu Vám jednostránkový podklad s čísly.`
 
@@ -247,7 +247,7 @@ Vy: totéž s `Pošlu Vám jednostránkový podklad s čísly.`
 
 1. `Problém: {problem}. Vyřešeno znamená: {kpis}.`
 2. `Je to 1:1 s někým, kdo dělal mou roli, na mé konkrétní situaci, ne kurz. {ask_line}.`
-3. `Riziko je omezené: intro call zdarma, session pod 8/10 se neplatí, review po třetí session, po 90 dnech končíme, když se nic nepohne.`
+3. `Riziko je omezené: intro call zdarma, session pod 9/10 se neplatí, review po třetí session, po 90 dnech končíme, když se nic nepohne.`
 4. V riziku > 0: `Peníze: nahradit jednoho z {n} seniorů, které můžeme ztratit, stojí 40 až 60 tisíc EUR. Tohle je {ask} EUR.` · V riziku = 0: `Peníze: jeden odchod, kterému předejdeme, nebo jeden kvartál skluzu na roadmapě to zaplatí dvacetkrát.`
 5. `Co se naučím, sepíšu pro tým, a faktura jde na firmu s naším číslem objednávky.`
 
@@ -264,7 +264,7 @@ Titulek: `Návrh mentoringu: {your_name}, {role}`
    - ld_budget: `6 sessions (5 placených + 1 zdarma)` → `1 975 EUR bez DPH` · `Intro call` → `zdarma` · `Faktura na` → `{company}, vystaví Marian Kamenistak (OSVČ), číslo objednávky na faktuře` · `Platba` → `na fakturu`
    - no_budget: `Pilot: 1 session` → `395 EUR bez DPH` · `Při pokračování do 30 dnů` → `započítá se do kvartálu o 6 sessions, celkem 1 975 EUR` · `Intro call` → `zdarma` · `Faktura na` → `{company}, vystaví Marian Kamenistak (OSVČ), číslo objednávky na faktuře` · `Platba` → `na fakturu`
 5. **Jak to měříme** — `Cíle na papíře před první session, výchozí stav zapsaný` · `Společné review po třetí session` · `Závěrečné review po šesté session` · `Stop klauzule: když se za 90 dní nic nepohne, končíme`
-6. **Kontrola rizika** — `Intro call zdarma` · `Session hodnocená pod 8/10 se neplatí` · `Veřejný ceník: marian.coach/cs/cenik/`
+6. **Kontrola rizika** — `Intro call zdarma` · `Session hodnocená pod 9/10 se neplatí` · `Veřejný ceník: marian.coach/cs/cenik/`
 7. **Zdroj rozpočtu** — ld_budget: `Rozpočet na vzdělávání a rozvoj (L&D), individuální alokace.` · no_budget: `Diskreční rozpočet týmu; před větší žádostí jedna session jako pilot.`
 8. **Proč teď** (jen první role) — `První role jako {role}. HBR / Zenger Folkman (2012): průměrný manažer dostane první leadership trénink ve 42 letech, zhruba deset let po tom, co začne vést lidi. CEB/Gartner: zhruba 60 % nových manažerů v prvních dvou letech nepodává výkon nebo selže.`
 9. **Zvažované alternativy** (jen když byly zadané) — `Konference: podobné peníze, dva dny přednášek, žádné pokračování na mém problému.` · `Kurz: levnější, obecný, bez zodpovědnosti za výsledek.` · `Interní mentor nebo kouč: zdarma, ale uvnitř mé reportovací linie, takže neřeknu tu neučesanou verzi problému.` · závěr: `1:1 na mém problému s cíli a stop klauzulí vychází na výsledek nejlevněji.`
@@ -296,7 +296,7 @@ Pravidlo: `Počítej jen řádky, které obhájíš před CFO, a pak výsledek v
 1. **„Na tohle nemáme rozpočet."** — `Většina firem má na osobu položku L&D nebo konference; přesně na tohle je. Když je naše vyčerpaná, můžu začít jednou session za 395 EUR a rozhodneme se potom, nebo to rozdělíme do dvou kvartálů.`
 2. **„Proč ne náš interní kouč nebo zkušenější kolega?"** — `Ty využiju taky. Tohle je někdo, kdo vedl engineering ve velkém a stojí mimo mou reportovací linii, takže můžu přinést tu neučesanou verzi problému. Dva různé nástroje.`
 3. **„Proč ne kurz nebo konference?"** — `Kurz řeší obecný případ; můj problém je konkrétní a má termín. Sessions jsou o mé skutečné situaci s cíli, na kterých se dohodneme. A je to levnější než jedna provize recruiterovi.`
-4. **„Jak poznáme, že to funguje?"** — `Cíle na papíře před první session, review po třetí a šesté, session pod 8/10 se neplatí a po 90 dnech končíme, když se nic nepohne. To je víc měření, než má většina školení.`
+4. **„Jak poznáme, že to funguje?"** — `Cíle na papíře před první session, review po třetí a šesté, session pod 9/10 se neplatí a po 90 dnech končíme, když se nic nepohne. To je víc měření, než má většina školení.`
 5. ty **„Co když po tom odejdeš?"** / Vy **„Co když po tom odejdete?"** — `Lidi obvykle odcházejí, když v roli stagnují, ne po tom, co do nich někdo investoval. Tohle je o tom dělat tuhle práci líp tady, a co se naučím, sepíšu pro tým.`
 
 ### Zdroje
@@ -313,7 +313,7 @@ Pravidlo: `Počítej jen řádky, které obhájíš před CFO, a pak výsledek v
 - Cíle na papíře před první session
 - Review po třetí session, závěrečné po šesté
 - Intro call zdarma
-- Session hodnocená pod 8/10 se neplatí
+- Session hodnocená pod 9/10 se neplatí
 
 ### Další kroky
 

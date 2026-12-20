@@ -49,7 +49,7 @@ Hard facts, verbatim, no paraphrase:
 - **Invoicing:** "invoiced to your company by Marian Kamenistak (sole trader), your PO number on the invoice, without VAT". Never "ELC Hub s.r.o.".
 - **Marian's numbers, and nothing else about him:** 3,662 sessions · 317 leaders · since 2019 · average session rating 9.79/10 · 78% of mentees company-sponsored. The email carries one of these (3,662 sessions); the one-pager carries the set.
 - **Evidence allowed:** Gallup 2019 (replacing an employee costs 0.5 to 2x salary); HBR / Zenger Folkman 2012 (first leadership training at 42, about a decade after first leading people); CEB / Gartner "about 60% of new managers underperform or fail in the first two years" (only when the user is first time in role); De Haan & Nilsson 2023 meta-analysis (moderate, replicated effect). Never 5.7x, 529%, 7:1 or any other coaching-ROI multiplier.
-- **Engagement terms:** targets on paper before session 1, review at session 3 and session 6, free intro call, any session the mentee rates under 8/10 is not charged, stop clause at 90 days if nothing moves.
+- **Engagement terms:** targets on paper before session 1, review at session 3 and session 6, free intro call, any session the mentee rates under 9/10 is not charged, stop clause at 90 days if nothing moves.
 
 ### 3. Build it: MCP tool if connected, otherwise from the reference
 
