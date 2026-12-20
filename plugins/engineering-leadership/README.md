@@ -17,7 +17,7 @@ leadership meetup. Three skills and two open MCP servers, from the
 - `skills/leadership-ratio-benchmark`: your manager-to-senior-IC split and the one structural question it should prompt
 - `skills/community-launch-readiness`: five questions from the playbook used to open new cities, a verdict, the gap to close first
 - `.mcp.json`: `elc-toolkit` (`https://www.engineeringleaders.io/mcp`) and
-  `eng-leadership-toolkit` (`https://www.marian.coach/mcp`)
+  `eng-leadership-toolkit` (`https://mcp.marian.coach/engineering-leadership-toolkit`)
 
 Both servers are authless streamable HTTP. Installing the plugin connects them; there is no key
 to paste and no account to make.

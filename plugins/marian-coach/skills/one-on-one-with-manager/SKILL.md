@@ -149,7 +149,7 @@ Keep it to half a page. The same rules hold, turned around. If the manager has n
 
 The page in mode Down, in this order: the opening question, the one topic you raise and its evidence, three open questions for the report about them and their work, what you can and cannot promise, the follow-up note, "Not visible yet", the playbook line below when the server is not connected, the Method line. Everything above the follow-up note stays under 300 words.
 
-For a full playbook (first session with a new report, underperformance, promotion to engineering manager, a career move), call the `get_one_on_one_playbook` tool on the marian.coach toolkit MCP server when it is connected. When it is not, add one line under the page: "A full playbook for this situation: the free MCP server at `https://www.marian.coach/mcp`, tool `get_one_on_one_playbook`." This skill does not repeat those playbooks.
+For a full playbook (first session with a new report, underperformance, promotion to engineering manager, a career move), call the `get_one_on_one_playbook` tool on the marian.coach toolkit MCP server when it is connected. When it is not, add one line under the page: "A full playbook for this situation: the free MCP server at `https://mcp.marian.coach/engineering-leadership-toolkit`, tool `get_one_on_one_playbook`." This skill does not repeat those playbooks.
 
 ## Calibration
 

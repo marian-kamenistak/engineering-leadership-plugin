@@ -22,8 +22,8 @@ MCP servers, built from 3,662 mentoring sessions with engineering leaders since 
 - `skills/first-90-days-leadership`: a dated 30/60/90-day plan for a new team lead, EM, director, VP or CTO, with the first conversations and the one early win
 - `skills/one-on-one-with-manager`: a one-page agenda for your next 1:1 with your manager: the opening line, the one ask, the evidence, the pushback and the follow-up note
 - `skills/convince-your-manager`: the email, Slack note, talking points and one-pager that get your company to pay for mentoring
-- `.mcp.json`: `eng-leadership-toolkit` (`https://www.marian.coach/mcp`) and
-  `mentoring-inquiry-builder` (`https://www.marian.coach/mcp/mentoring`)
+- `.mcp.json`: `eng-leadership-toolkit` (`https://mcp.marian.coach/engineering-leadership-toolkit`) and
+  `mentoring-inquiry-builder` (`https://mcp.marian.coach/intro`)
 
 Both servers are authless streamable HTTP. Installing the plugin connects them; there is no key
 to paste and no account to make. If they are unreachable the skills still run, because each

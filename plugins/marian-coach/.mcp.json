@@ -3,11 +3,11 @@
   "mcpServers": {
     "eng-leadership-toolkit": {
       "type": "streamable-http",
-      "url": "https://www.marian.coach/mcp"
+      "url": "https://mcp.marian.coach/engineering-leadership-toolkit"
     },
     "mentoring-inquiry-builder": {
       "type": "streamable-http",
-      "url": "https://www.marian.coach/mcp/mentoring"
+      "url": "https://mcp.marian.coach/intro"
     }
   }
 }

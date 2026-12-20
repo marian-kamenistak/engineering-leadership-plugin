@@ -74,8 +74,8 @@ And the MCP servers, the data and the calculators behind the skills:
 
 | Server | In plugin | Endpoint | What it does |
 |---|---|---|---|
-| `eng-leadership-toolkit` | both | `https://www.marian.coach/mcp` | Read-only: both value calculators, the 17-question readiness test, leadership benchmarks, 1:1 playbooks, first-time-manager guidance, mentor vs coach vs advisor, coaching cost estimate, mentoring business case |
-| `mentoring-inquiry-builder` | `marian-coach` | `https://www.marian.coach/mcp/mentoring` | Builds a mentoring inquiry and, if you want one, a formal itemised offer and a booking link. One tool collects contact details, and it says so |
+| `eng-leadership-toolkit` | both | `https://mcp.marian.coach/engineering-leadership-toolkit` | Read-only: both value calculators, the 17-question readiness test, leadership benchmarks, 1:1 playbooks, first-time-manager guidance, mentor vs coach vs advisor, coaching cost estimate, mentoring business case |
+| `mentoring-inquiry-builder` | `marian-coach` | `https://mcp.marian.coach/intro` | Builds a mentoring inquiry and, if you want one, a formal itemised offer and a booking link. One tool collects contact details, and it says so |
 | `elc-toolkit` | `engineering-leadership` | `https://www.engineeringleaders.io/mcp` | Leadership-ratio benchmark, community-launch readiness, partnership business case, leadership career path |
 
 The skills work when the servers are unreachable. Each one carries its model in plain markdown,
