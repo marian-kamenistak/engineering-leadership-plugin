@@ -10,17 +10,16 @@
       "name": "engineering-career",
       "source": "./plugins/engineering-career",
       "displayName": "Engineering Career",
-      "description": "Career tools for engineering leaders and developers: team-lead readiness, market value and salary estimates, a promotion case, a first-90-days plan, 1:1 prep with your manager, pitch scoring and a LinkedIn rewrite plan. Each skill works on your own situation.",
+      "description": "Career tools for engineering leaders and developers: a team-lead readiness test, a salary estimate from skills you score yourself, and a one-page agenda for your next 1:1 with your manager, plus the Engineering Leadership Toolkit's tools for first-90-days plans, performance reviews and hard decisions. Each skill works on your own situation.",
       "version": "1.0.0",
       "keywords": [
         "career",
         "team-lead",
         "engineering-management",
         "salary",
-        "promotion",
-        "first-90-days",
         "one-on-ones",
-        "linkedin"
+        "first-90-days",
+        "developer"
       ]
     },
     {
