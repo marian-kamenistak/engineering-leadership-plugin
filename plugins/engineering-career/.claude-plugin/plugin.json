@@ -20,5 +20,9 @@
     "first-90-days",
     "developer"
   ],
-  "skills": "./skills/"
+  "skills": "./skills/",
+  "icon": "./assets/icon.png",
+  "supportUrl": "https://www.marian.coach/contact/",
+  "documentationUrl": "https://github.com/marian-kamenistak/engineering-leadership-plugin/tree/master/plugins/engineering-career#readme",
+  "termsOfServiceUrl": "https://www.marian.coach/terms/"
 }
