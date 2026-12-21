@@ -1,11 +1,28 @@
 {
   "name": "marian-coach",
-  "description": "Plugins for engineering leaders by Marian Kamenistak: marian-coach for your own career, engineering-leadership for your team and org.",
+  "description": "Plugins for engineering leaders by Marian: marian-coach for your own career, engineering-leadership for your team and org.",
   "owner": {
-    "name": "Marian Kamenistak",
+    "name": "Marian",
     "url": "https://github.com/marian-kamenistak"
   },
   "plugins": [
+    {
+      "name": "engineering-career",
+      "source": "./plugins/engineering-career",
+      "displayName": "Engineering Career",
+      "description": "Career tools for engineering leaders and developers: team-lead readiness, market value and salary estimates, a promotion case, a first-90-days plan, 1:1 prep with your manager, pitch scoring and a LinkedIn rewrite plan. Each skill works on your own situation.",
+      "version": "1.0.0",
+      "keywords": [
+        "career",
+        "team-lead",
+        "engineering-management",
+        "salary",
+        "promotion",
+        "first-90-days",
+        "one-on-ones",
+        "linkedin"
+      ]
+    },
     {
       "name": "grow-your-value",
       "source": "./plugins/grow-your-value",

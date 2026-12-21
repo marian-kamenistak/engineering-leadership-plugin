@@ -1,0 +1,16 @@
+{
+  "name": "engineering-career",
+  "displayName": "Engineering Career",
+  "description": "Career tools for engineering leaders and developers: team-lead readiness, market value and salary estimates, a promotion case, a first-90-days plan, 1:1 prep with your manager, pitch scoring and a LinkedIn rewrite plan. Each skill works on your own situation.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Marian",
+    "url": "https://github.com/marian-kamenistak/engineering-leadership-plugin"
+  },
+  "homepage": "https://github.com/marian-kamenistak/engineering-leadership-plugin/tree/master/plugins/engineering-career",
+  "repository": "https://github.com/marian-kamenistak/engineering-leadership-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.marian.coach/privacy-policy/",
+  "keywords": ["career", "team-lead", "engineering-management", "salary", "market-value", "promotion", "first-90-days", "one-on-ones", "linkedin", "developer"],
+  "skills": "./skills/"
+}
