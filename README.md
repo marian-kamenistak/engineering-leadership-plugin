@@ -11,7 +11,7 @@ section-by-section plan to rewrite the profile. All three skills also ship in `m
 install this one if that is all you want.
 
 **`engineering-leadership`** is about your team and your org. Why is the team slow, is the org
-top-heavy, are we ready to start a local leadership meetup.
+top-heavy, how do I grow a new team lead, are we ready to start a local leadership meetup.
 
 **`elc-awesome-speaker`** gets your talk ready for a stage: a score on the seven ELC Conference
 criteria with the fixes that add the most points, then the deck. It lives in its own repo,
@@ -48,6 +48,7 @@ Then ask Claude something like:
 - "Write the case for my company to pay for a mentor."
 - "Here are our Jira exports. Why is the team slow?"
 - "Is my engineering org too top-heavy?"
+- "I'm promoting a developer to team lead. Build the program."
 
 **Moved in this version:** `team-lead-readiness` and `engineering-salary-calculator` now live in
 `marian-coach`. If you installed `engineering-leadership` for them, install `marian-coach` too.
@@ -68,6 +69,7 @@ Then ask Claude something like:
 | `marian-coach` | `convince-your-manager` | How do I get my company to pay for mentoring? The email, a Slack version, talking points and a one-pager for finance, in English or Czech |
 | `engineering-leadership` | `to-high-performing-team-in-6-sprints` | Why is the team slow? Five delivery KPIs from your Jira CSV exports, the feedback loops behind them, and a 6-sprint plan with an HTML report |
 | `engineering-leadership` | `leadership-ratio-benchmark` | Is the org top-heavy? Your manager-to-senior-IC split and the one question that shape should make you ask |
+| `engineering-leadership` | `new-team-lead-growth-program` | I promoted a developer to team lead. What now? A 12-week program for one named lead: dated pages, prep for your weekly hour with them, reviews in weeks 4, 8 and 12, and a check of the engineering manager and product manager pair. [Guide with a filled-in example](https://www.marian.coach/blog/new-team-lead-training-program/) |
 | `engineering-leadership` | `community-launch-readiness` | Should I start a leadership meetup in my city? Five questions from the playbook used to open new cities, a verdict, and the gap to close first |
 
 And the MCP servers, the data and the calculators behind the skills:

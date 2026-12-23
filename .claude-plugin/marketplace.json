@@ -65,8 +65,8 @@
       "name": "engineering-leadership",
       "source": "./plugins/engineering-leadership",
       "displayName": "Engineering Leadership",
-      "description": "For your team and your org: delivery KPIs from your Jira data and a 6-sprint plan to fix them, your manager-to-senior-IC split and the question it should prompt, and a go or no-go check before you launch a local leadership community. From the Engineering Leaders Community.",
-      "version": "2.0.3",
+      "description": "For your team and your org: delivery KPIs from your Jira data and a 6-sprint plan to fix them, your manager-to-senior-IC split and the question it should prompt, a 12-week growth program for a newly promoted team lead, and a go or no-go check before you launch a local leadership community. From the Engineering Leaders Community.",
+      "version": "2.1.0",
       "keywords": [
         "engineering-management",
         "team-health",
@@ -75,6 +75,8 @@
         "jira",
         "org-design",
         "manager-ratio",
+        "team-lead",
+        "onboarding",
         "community",
         "meetups"
       ]
