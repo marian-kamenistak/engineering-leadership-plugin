@@ -98,8 +98,8 @@ Title: `Mentoring engagement proposal: {your_name}, {role}`
 1. **The problem to fix in the next 90 days** — `{problem}` (capitalise the first letter)
 2. **What success looks like by session 6** — the KPIs as bullets
 3. **What it is**
-   - ld_budget: `6 one-hour 1:1 sessions over 3 months, plus async access between sessions, with Marian Kamenistak (marian.coach). Engineering leader; scaled engineering at Mews from 8 to 80 teams through Series C; 3,662 mentoring sessions with 317 leaders since 2019; average session rating 9.79/10.`
-   - no_budget: `Pilot: one 60-minute 1:1 session with Marian Kamenistak (marian.coach). Engineering leader; scaled engineering at Mews from 8 to 80 teams through Series C; 3,662 mentoring sessions with 317 leaders since 2019; average session rating 9.79/10. If continued within 30 days, the session counts toward the 6-session quarter.`
+   - ld_budget: `6 one-hour 1:1 sessions over 3 months, plus async access between sessions, with Marian Kamenistak (marian.coach). Engineering leader; scaled engineering at Mews from 25 to 110+ people, while delivering 80%+ of the roadmap each quarter; 3,662 mentoring sessions with 317 leaders since 2019; average session rating 9.79/10.`
+   - no_budget: `Pilot: one 60-minute 1:1 session with Marian Kamenistak (marian.coach). Engineering leader; scaled engineering at Mews from 25 to 110+ people, while delivering 80%+ of the roadmap each quarter; 3,662 mentoring sessions with 317 leaders since 2019; average session rating 9.79/10. If continued within 30 days, the session counts toward the 6-session quarter.`
 4. **Investment** (table)
    - ld_budget: `6 sessions (5 paid + 1 free)` → `1,975 EUR without VAT` · `Intro call` → `free` · `Invoiced to` → `{company} by Marian Kamenistak (sole trader), PO number on the invoice` · `Payment` → `on invoice`
    - no_budget: `Pilot: 1 session` → `395 EUR without VAT` · `If continued within 30 days` → `counts toward the 6-session quarter, 1,975 EUR total` · `Intro call` → `free` · `Invoiced to` → `{company} by Marian Kamenistak (sole trader), PO number on the invoice` · `Payment` → `on invoice`
@@ -258,8 +258,8 @@ Titulek: `Návrh mentoringu: {your_name}, {role}`
 1. **Co chci vyřešit v příštích 90 dnech** — `{problem}`
 2. **Jak vypadá úspěch do šesté session** — KPI jako odrážky
 3. **Co to je**
-   - ld_budget: `6 hodinových 1:1 sessions během 3 měsíců plus async přístup mezi nimi, s Marianem Kamenistakem (marian.coach). Engineering leader; v Mews rozšířil engineering z 8 na 80 týmů přes Series C; 3 662 mentoringových sessions se 317 leadery od roku 2019; průměrné hodnocení sessions 9,79/10.`
-   - no_budget: `Pilot: jedna 60minutová 1:1 session s Marianem Kamenistakem (marian.coach). Engineering leader; v Mews rozšířil engineering z 8 na 80 týmů přes Series C; 3 662 mentoringových sessions se 317 leadery od roku 2019; průměrné hodnocení sessions 9,79/10. Při pokračování do 30 dnů se session započítá do kvartálu o 6 sessions.`
+   - ld_budget: `6 hodinových 1:1 sessions během 3 měsíců plus async přístup mezi nimi, s Marianem Kamenistakem (marian.coach). Engineering leader; v Mews rozšířil engineering z 25 na 110+ lidí a 80 %+ roadmapy dodané kvartál co kvartál; 3 662 mentoringových sessions se 317 leadery od roku 2019; průměrné hodnocení sessions 9,79/10.`
+   - no_budget: `Pilot: jedna 60minutová 1:1 session s Marianem Kamenistakem (marian.coach). Engineering leader; v Mews rozšířil engineering z 25 na 110+ lidí a 80 %+ roadmapy dodané kvartál co kvartál; 3 662 mentoringových sessions se 317 leadery od roku 2019; průměrné hodnocení sessions 9,79/10. Při pokračování do 30 dnů se session započítá do kvartálu o 6 sessions.`
 4. **Investice** (tabulka)
    - ld_budget: `6 sessions (5 placených + 1 zdarma)` → `1 975 EUR bez DPH` · `Intro call` → `zdarma` · `Faktura na` → `{company}, vystaví Marian Kamenistak (OSVČ), číslo objednávky na faktuře` · `Platba` → `na fakturu`
    - no_budget: `Pilot: 1 session` → `395 EUR bez DPH` · `Při pokračování do 30 dnů` → `započítá se do kvartálu o 6 sessions, celkem 1 975 EUR` · `Intro call` → `zdarma` · `Faktura na` → `{company}, vystaví Marian Kamenistak (OSVČ), číslo objednávky na faktuře` · `Platba` → `na fakturu`
